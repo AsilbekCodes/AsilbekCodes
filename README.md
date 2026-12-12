@@ -1,7 +1,5 @@
 
-<p align="center">
-  <img src="./images/banner.png" alt="Asilbek Abdunabiyev Banner" width="100%"/>
-</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=FF5733&center=true&vCenter=true&width=1000&height=80&lines=Full-Stack+Developer+from+Samarkand;Software+Engineer;Web+Developer+and+Mentor" alt="Typing SVG" />
